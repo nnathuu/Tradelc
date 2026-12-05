@@ -1,0 +1,102 @@
+[
+  {
+    "lcId": "1",
+    "uploader": "0x27920897f8f0bec933b1608B95DF767FFC22f6f2",
+    "filename": "PackingList_LC1.pdf",
+    "size": 2764,
+    "fileHash": "0x4f7666ef834f1867615fe739512c0840dbb19b16ecccc4a275f9d756a2ee9e8f",
+    "cid": null,
+    "uri": "http://localhost:4000/api/files/4f7666ef834f1867615fe739512c0840dbb19b16ecccc4a275f9d756a2ee9e8f.pdf",
+    "createdAt": "2026-11-23T06:59:05.744Z"
+  },
+  {
+    "lcId": "2",
+    "uploader": "0x27920897f8f0bec933b1608B95DF767FFC22f6f2",
+    "filename": "Bo_chung_tu_LC1_thieu_PackingList.pdf",
+    "size": 3899,
+    "fileHash": "0x7f34e63639b232442b553db0e5e88eb57e3289b1a1a11c5e2fe4c560a9840396",
+    "cid": null,
+    "uri": "http://localhost:4000/api/files/7f34e63639b232442b553db0e5e88eb57e3289b1a1a11c5e2fe4c560a9840396.pdf",
+    "createdAt": "2026-11-23T07:20:38.054Z"
+  },
+  {
+    "lcId": "2",
+    "uploader": "0x27920897f8f0bec933b1608B95DF767FFC22f6f2",
+    "filename": "Bo_chung_tu_LC1.pdf",
+    "size": 5616,
+    "fileHash": "0x4468d16fa3e16d1694d83a04b355539b7f268589d7847c555badf9b819f0babb",
+    "cid": null,
+    "uri": "http://localhost:4000/api/files/4468d16fa3e16d1694d83a04b355539b7f268589d7847c555badf9b819f0babb.pdf",
+    "createdAt": "2026-11-23T07:22:41.418Z"
+  },
+  {
+    "lcId": "3",
+    "uploader": "0x27920897f8f0bec933b1608B95DF767FFC22f6f2",
+    "filename": "Bo_chung_tu_LC1.pdf",
+    "size": 5616,
+    "fileHash": "0x4468d16fa3e16d1694d83a04b355539b7f268589d7847c555badf9b819f0babb",
+    "cid": null,
+    "uri": "http://localhost:4000/api/files/4468d16fa3e16d1694d83a04b355539b7f268589d7847c555badf9b819f0babb.pdf",
+    "createdAt": "2026-11-23T07:34:59.117Z"
+  },
+  {
+    "lcId": "3",
+    "uploader": "0x27920897f8f0bec933b1608B95DF767FFC22f6f2",
+    "filename": "Bo_chung_tu_LC3.pdf",
+    "size": 30544,
+    "fileHash": "0xd36cc8eb29c4456323ebbcb3c38e76819e25659bd6be4e6bc6098ef9e72f36f3",
+    "cid": null,
+    "uri": "http://localhost:4000/api/files/d36cc8eb29c4456323ebbcb3c38e76819e25659bd6be4e6bc6098ef9e72f36f3.pdf",
+    "createdAt": "2026-11-23T07:49:00.182Z"
+  },
+  {
+    "lcId": "IPFS-TEST",
+    "uploader": "test",
+    "filename": "Bo_chung_tu_LC1.pdf",
+    "size": 5616,
+    "fileHash": "0x4468d16fa3e16d1694d83a04b355539b7f268589d7847c555badf9b819f0babb",
+    "cid": "QmREM11Qvm6qzjLLVK46vAuN6sqHmYxwobFEYWFLs75fcp",
+    "uri": "ipfs://QmREM11Qvm6qzjLLVK46vAuN6sqHmYxwobFEYWFLs75fcp",
+    "createdAt": "2026-11-23T17:00:44.563Z"
+  },
+  {
+    "lcId": "1",
+    "uploader": "Exporter",
+    "filename": "PackingList_LC1.pdf",
+    "size": 2764,
+    "fileHash": "0x4f7666ef834f1867615fe739512c0840dbb19b16ecccc4a275f9d756a2ee9e8f",
+    "cid": "QmUH5NG6tMRcS9ycNXAAbUP32TTznLiktgV1wSPg6y62Bq",
+    "uri": "ipfs://QmUH5NG6tMRcS9ycNXAAbUP32TTznLiktgV1wSPg6y62Bq",
+    "createdAt": "2026-11-23T17:14:36.709Z"
+  },
+  {
+    "lcId": "2",
+    "uploader": "Exporter",
+    "filename": "Bo_chung_tu_LC1_thieu_PackingList.pdf",
+    "size": 3899,
+    "fileHash": "0x7f34e63639b232442b553db0e5e88eb57e3289b1a1a11c5e2fe4c560a9840396",
+    "cid": "QmNV38MiZpqmxproU2Jx3hJgubnibWvvteKnodMrnfNqSf",
+    "uri": "ipfs://QmNV38MiZpqmxproU2Jx3hJgubnibWvvteKnodMrnfNqSf",
+    "createdAt": "2026-11-23T17:15:28.763Z"
+  },
+  {
+    "lcId": "2",
+    "uploader": "Exporter",
+    "filename": "Bo_chung_tu_LC1.pdf",
+    "size": 5616,
+    "fileHash": "0x4468d16fa3e16d1694d83a04b355539b7f268589d7847c555badf9b819f0babb",
+    "cid": "QmREM11Qvm6qzjLLVK46vAuN6sqHmYxwobFEYWFLs75fcp",
+    "uri": "ipfs://QmREM11Qvm6qzjLLVK46vAuN6sqHmYxwobFEYWFLs75fcp",
+    "createdAt": "2026-11-23T17:16:24.429Z"
+  },
+  {
+    "lcId": "3",
+    "uploader": "Exporter",
+    "filename": "Bo_chung_tu_LC3.pdf",
+    "size": 30544,
+    "fileHash": "0xd36cc8eb29c4456323ebbcb3c38e76819e25659bd6be4e6bc6098ef9e72f36f3",
+    "cid": "Qmc8ZEMsjuS6vvZG6bEk2HtgU1E399rxH6XGjenBo4m5Dw",
+    "uri": "ipfs://Qmc8ZEMsjuS6vvZG6bEk2HtgU1E399rxH6XGjenBo4m5Dw",
+    "createdAt": "2026-11-23T17:17:13.278Z"
+  }
+]
